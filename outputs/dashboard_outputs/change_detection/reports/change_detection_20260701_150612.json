@@ -1,0 +1,9 @@
+{
+    "before_image": "outputs/dashboard_outputs/change_detection/uploads/before_20260701_150612.png",
+    "after_image": "outputs/dashboard_outputs/change_detection/uploads/after_20260701_150612.png",
+    "similarity": 0.4518,
+    "threshold": 0.64,
+    "status": "Changed",
+    "pipeline_time_ms": 68.33,
+    "timestamp": "20260701_150612"
+}

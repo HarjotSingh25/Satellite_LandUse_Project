@@ -1,0 +1,10 @@
+{
+    "prediction": "River",
+    "confidence": 76.37,
+    "dataset": "EuroSAT",
+    "model": "ResNet18 Transfer Learning",
+    "device": "MPS",
+    "image_size": "224 \u00d7 224",
+    "inference_time_ms": 304.2,
+    "pipeline_time_ms": 348.47
+}

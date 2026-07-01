@@ -1,0 +1,6 @@
+image,true,predicted,confidence
+dataset/UCMerced/Images/freeway/freeway62.tif,Highway,River,1.0
+dataset/UCMerced/Images/freeway/freeway61.tif,Highway,River,1.0
+dataset/UCMerced/Images/sparseresidential/sparseresidential13.tif,Residential,Highway,1.0
+dataset/UCMerced/Images/freeway/freeway63.tif,Highway,River,0.9999998807907104
+dataset/UCMerced/Images/mediumresidential/mediumresidential93.tif,Residential,River,0.9999983310699463

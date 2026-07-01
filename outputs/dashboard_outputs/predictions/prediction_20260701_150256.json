@@ -1,0 +1,10 @@
+{
+    "prediction": "Highway",
+    "confidence": 100.0,
+    "dataset": "EuroSAT",
+    "model": "ResNet18 Transfer Learning",
+    "device": "MPS",
+    "image_size": "224 \u00d7 224",
+    "inference_time_ms": 358.39,
+    "pipeline_time_ms": 400.59
+}
